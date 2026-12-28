@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>M.M.M Metal Export & Import</title>
+<meta name="claude:search" content="Bilingual Hebrew and English landing page for an Israeli scrap iron and metal export and import company. Visitors read the company story, services, accepted metals and FAQ, browse a 3D photo carousel and request a price quote. Steel-grey and black industrial look with red accents, sparks animation and a metal logo plaque.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="מ.מ.מ יצוא ויבוא פלדות בע״מ – קנייה, פינוי, מיון ויצוא פסולת ברזל ומתכות. מגרש ענק בנשר, חלק מקבוצת פרץ מתכות.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,6 +157,9 @@ p{margin:0;max-width:65ch}
 .stat{padding:28px clamp(14px,2vw,28px);border-inline-end:1px solid var(--seam);display:grid;gap:6px;min-width:0}
 .stat:last-child{border-inline-end:0}
 .stat .n{font-family:var(--f-display);font-size:clamp(3.4rem,6vw,5.4rem);line-height:.9;color:var(--chrome);font-variant-numeric:tabular-nums}
+.stat .n .globe{width:.82em;height:.82em;display:block;color:var(--chrome);margin-block:.04em}
+.stat .n .globe .mer{transform-origin:24px 24px;animation:spinGlobe 6s linear infinite}
+@keyframes spinGlobe{0%{transform:scaleX(1)}50%{transform:scaleX(-1)}100%{transform:scaleX(1)}}
 .stat .n em{font-style:normal;color:var(--red)}
 .stat .l{font-size:.95rem;color:var(--dim)}
 @media (max-width:760px){.stats-grid{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-inline-end:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--seam)}}
@@ -580,7 +584,7 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=
         <span class="line"><span data-i18n="hero.l2">לאימפריה</span></span>
         <span class="line"><span class="metal" data-i18n="hero.l3">של ברזל</span></span>
       </h1>
-      <p class="hero-sub" data-i18n="hero.sub">מ.מ.מ יצוא ויבוא פלדות בע״מ, חלק מקבוצת פרץ מתכות. קונים, מפנים, ממיינים ומייצאים פסולת ברזל ומתכות למפעלים בכל העולם, בעיקר באירופה ובאסיה, ומייבאים ברזל איכותי לכל צורך.</p>
+      <p class="hero-sub" data-i18n="hero.sub">מ.מ.מ יצוא ויבוא פלדות בע״מ, חלק מקבוצת פרץ מתכות. קונים, מפנים, ממיינים ומייצאים פסולת ברזל ומתכות למפעלים בכל העולם, ומייבאים ברזל איכותי לכל צורך.</p>
       <div class="hero-cta">
         <a class="btn" href="#contact"><span data-i18n="cta.quote">קבלו הצעת מחיר</span>
           <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -622,7 +626,7 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=
     <div class="stats-grid">
       <div class="stat rv"><div class="n"><span class="count" data-to="15">15</span><em>+</em></div><div class="l" data-i18n="s.years">שנות ניסיון, מאז 2011</div></div>
       <div class="stat rv"><div class="n"><span class="count" data-to="2">2</span></div><div class="l" data-i18n="s.yards">מגרשי ענק, בצפון ובדרום</div></div>
-      <div class="stat rv"><div class="n"><span class="count" data-to="2">2</span></div><div class="l" data-i18n="s.cont">יבשות יצוא עיקריות: אירופה ואסיה</div></div>
+      <div class="stat rv"><div class="n"><svg class="globe" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="24" cy="24" r="20"/><path d="M4 24h40M8 13h32M8 35h32"/><ellipse class="mer" cx="24" cy="24" rx="9" ry="20"/><path d="M24 4v40"/></svg></div><div class="l" data-i18n="s.cont">יצוא למפעלים בכל העולם</div></div>
       <div class="stat rv"><div class="n">100</div><div class="l" data-i18n="s.duns">מדורגים ב-Dun's 100 לשנת 2023</div></div>
     </div>
   </div>
@@ -651,8 +655,8 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=
     </div>
 
     <div class="timeline" aria-label="ציר זמן">
-      <div class="tl rv"><div class="dot"></div><div class="y">2011</div><p data-i18n="tl.1">מיקי פרץ מקים את "פרץ מתכות". עסק קטן עם חלום גדול.</p></div>
-      <div class="tl rv"><div class="dot"></div><div class="y">2021</div><p data-i18n="tl.2">מיקי מקים את מ.מ.מ יצוא ויבוא פלדות בע"מ ואת המגרש בנשר.</p></div>
+      <div class="tl rv"><div class="dot"></div><div class="y">2011</div><p data-i18n="tl.1">הקמת "פרץ מתכות". עסק קטן עם חלום גדול.</p></div>
+      <div class="tl rv"><div class="dot"></div><div class="y">2021</div><p data-i18n="tl.2">הקמת מ.מ.מ יצוא ויבוא פלדות בע"מ והמגרש בנשר.</p></div>
       <div class="tl rv"><div class="dot"></div><div class="y">2023</div><p data-i18n="tl.3">הקבוצה מדורגת בדירוג Dun's 100 בין חברות המתכת המובילות.</p></div>
       <div class="tl rv"><div class="dot"></div><div class="y" data-i18n="tl.4y">היום</div><p data-i18n="tl.4">צי משאיות, שני מגרשים ויצוא ימי למפעלים בכל העולם.</p></div>
     </div>
@@ -667,7 +671,7 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=
       <div class="wrap">
         <div style="display:grid;gap:18px">
           <span class="eyebrow" data-i18n="edge.eyebrow">היתרון הטכנולוגי</span>
-          <h2 data-i18n="edge.title">הציוד המתקדם<br><span class="metal">ביותר בארץ</span></h2>
+          <h2 data-i18n="edge.title">הציוד <span class="metal">המתקדם</span></h2>
           <p data-i18n="edge.p">לב הפעילות של MMM נמצא במגרש הענק בנשר, אחד ממגרשי הברזל הגדולים בארץ, עם מכונות פירוק וקיצוץ ברזל מהמתקדמות בישראל.</p>
         </div>
         <ul class="edge-list">
@@ -695,7 +699,7 @@ html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns=
     <div class="sec-head">
       <span class="eyebrow rv" data-i18n="svc.eyebrow">פעילות החברה</span>
       <h2 class="rv" data-i18n="svc.title">מהחצר שלכם<br>למפעלים בחו"ל</h2>
-      <p class="rv" data-i18n="svc.p">אנחנו קונים ברזל מספקים מכל הארץ. הברזל עובר קיצוץ, מיון וסיווג, ומיד לאחר מכן יוצא למפעלים בכל העולם, בעיקר באירופה ובאסיה.</p>
+      <p class="rv" data-i18n="svc.p">אנחנו קונים ברזל מספקים מכל הארץ. הברזל עובר קיצוץ, מיון וסיווג, ומיד לאחר מכן יוצא למפעלים בכל העולם.</p>
     </div>
     <div class="flow">
       <article class="svc rv">
@@ -1023,21 +1027,21 @@ const CONFIG = {
     "cta.quote":"Get a Quote","cta.story":"Our Story",
     "hero.eyebrow":"Iron & metal export and import · Nesher, Israel",
     "hero.l1":"From a small dream","hero.l2":"to an empire","hero.l3":"of steel",
-    "hero.sub":"M.M.M Steel Export & Import Ltd, part of the Peretz Metals Group. We buy, collect, sort and export ferrous and non-ferrous scrap to mills worldwide, mainly in Europe and Asia, and import quality steel for every need.",
+    "hero.sub":"M.M.M Steel Export & Import Ltd, part of the Peretz Metals Group. We buy, collect, sort and export ferrous and non-ferrous scrap to mills worldwide, and import quality steel for every need.",
     "hero.chip1":"Nesher yard operating",
     "m.rebar":"Rebar","m.copper":"Copper","m.alu":"Aluminium","m.brass":"Brass","m.ss":"Stainless","m.struct":"Structural steel","m.pipes":"Sheet & pipe","m.bat":"Batteries",
-    "s.years":"Years of experience, since 2011","s.yards":"Giant yards, north and south","s.cont":"Main export continents: Europe & Asia","s.duns":"Ranked in Dun's 100, 2023",
+    "s.years":"Years of experience, since 2011","s.yards":"Giant yards, north and south","s.cont":"Export to mills worldwide","s.duns":"Ranked in Dun's 100, 2023",
     "story.eyebrow":"Our story","story.title":"Entrepreneurship, vision<br>and hard work",
     "story.p1":"Behind the group stands <strong>Miki (Michael) Peretz</strong>, 40, married with three children, from Ashdod. Miki started small in 2011 by founding <strong>Peretz Metals</strong>, and in 2021 he expanded by founding <strong>MMM</strong>.",
     "story.p2":"What began as a modest business has grown into a leading industrial group with a modern truck fleet and two giant yards, one in the south and one in the north.",
     "story.p3":"From day one Miki has been driven by recycling and sustainability. He was among the first in Israel to export scrap iron and metals abroad for green recycling, believing an environmental burden can become a valuable industrial resource.",
     "story.fname":"Michael (Miki) Peretz","story.frole":"Founder & owner, Peretz Metals Group Ltd","story.since":"Since",
-    "tl.1":"Miki Peretz founds Peretz Metals. A small business with a big dream.","tl.2":"Miki founds M.M.M Steel Export & Import Ltd and the Nesher yard.","tl.3":"The group is ranked in Dun's 100 among Israel's leading metal companies.","tl.4y":"Today","tl.4":"A truck fleet, two yards and sea freight to mills worldwide.",
-    "edge.eyebrow":"Our technology edge","edge.title":"The most advanced<br><span class=\"metal\">equipment in Israel</span>",
+    "tl.1":"Peretz Metals is founded. A small business with a big dream.","tl.2":"M.M.M Steel Export & Import Ltd and the Nesher yard are founded.","tl.3":"The group is ranked in Dun's 100 among Israel's leading metal companies.","tl.4y":"Today","tl.4":"A truck fleet, two yards and sea freight to mills worldwide.",
+    "edge.eyebrow":"Our technology edge","edge.title":"Advanced <span class=\"metal\">equipment</span>",
     "edge.p":"MMM operates from its giant yard in Nesher, one of the largest scrap yards in Israel, equipped with some of the most advanced dismantling and shearing machines in the country.",
     "edge.l1t":"Advanced shearing machines","edge.l1":"Shearing and dismantling machines among the most advanced in Israel.","edge.l2t":"Two giant yards","edge.l2":"A northern and a southern yard, covering the whole country.","edge.l3t":"Sea-freight export","edge.l3":"Among the first in Israel to ship scrap iron by vessel to mills abroad.",
     "vision.eyebrow":"Our vision","vision.q":"To become the largest iron exporter and importer <span class=\"hot\">in the Middle East</span>","vision.c":"Reliable, fast, cost-effective service for every client",
-    "svc.eyebrow":"What we do","svc.title":"From your yard<br>to mills abroad","svc.p":"We buy iron from suppliers across Israel. It is sheared, sorted and graded, then shipped to mills all over the world, mainly in Europe and Asia.",
+    "svc.eyebrow":"What we do","svc.title":"From your yard<br>to mills abroad","svc.p":"We buy iron from suppliers across Israel. It is sheared, sorted and graded, then shipped to mills all over the world.",
     "svc.1t":"Buying, collection & clearance","svc.1":"We buy and clear all kinds of iron and metal scrap from construction sites, factories and yards.",
     "svc.2t":"Transport & logistics","svc.2":"Crane and roll-off trucks, container placement and haulage for every type of metal.",
     "svc.3t":"Sorting, processing & recycling","svc.3":"Professional shearing, sorting and grading on advanced machines, ready for green recycling.",
